@@ -1,0 +1,618 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>M Noor Ul Amin — AI Automation &amp; Media Architect</title>
+  <meta name="description" content="Muhammad Noor Ul Amin — HUD Command Center Portfolio. GoHighLevel CRM, workflows, custom APIs, paid search. 13 years. $7M+ in tracked revenue.">
+  
+  <!-- OG / Twitter Cards -->
+  <meta property="og:title" content="M Noor Ul Amin — AI Automation &amp; Media Architect">
+  <meta property="og:description" content="AI Automation &amp; Media Architect. GoHighLevel CRM, workflows, custom APIs, paid search. 13 years. $7M+ in tracked revenue.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+  
+  <!-- Premium Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&amp;family=JetBrains+Mono:wght@400;500;600;700&amp;family=Manrope:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="index.css">
+  
+  <!-- GSAP for advanced animations -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+</head>
+<body class="bg-background text-foreground antialiased overflow-hidden">
+
+  <!-- Custom HUD Trailing Cursor -->
+  <div id="custom-cursor" class="custom-cursor" aria-hidden="true">
+    <div class="cursor-ring"></div>
+    <div class="cursor-dot"></div>
+  </div>
+
+  <!-- preloader Terminal Console -->
+  <div id="preloader" class="preloader" role="status" aria-live="polite" aria-label="System loading">
+    <div class="preloader-overlay-grid"></div>
+    <div class="preloader-terminal corner-brackets">
+      <div class="terminal-header">
+        <span class="dot-red"></span>
+        <span class="terminal-title">SYSTEM_INIT_DECK</span>
+      </div>
+      <div id="preloader-log" class="preloader-log">
+        <p class="log-line text-cyan">> CONNECTING TO PORTFOLIO SERVER...</p>
+        <p class="log-line text-cyan">> LOADING ASSET: noor_wattoo_portrait.png</p>
+        <p class="log-line text-cyan">> LOADING ASSET: dashboards_consoles.png</p>
+        <p class="log-line text-cyan">> MOUNTING NEURAL PARTICLE PHYSICS ENGINE...</p>
+      </div>
+      <div class="preloader-bar-container">
+        <div id="preloader-bar" class="preloader-bar"></div>
+      </div>
+      <div class="preloader-footer">
+        <span class="percent-label">CALIBRATING NEURAL FLOWS:</span>
+        <span id="preloader-percent" class="percent-number">00%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Neural Traffic Canvas -->
+  <div class="canvas-wrap" aria-hidden="true">
+    <canvas id="neural-canvas"></canvas>
+    <div class="canvas-shading"></div>
+  </div>
+
+  <!-- HUD Global Framework -->
+  <div class="hud-wrapper">
+    
+    <!-- Top System Dashboard Header -->
+    <header class="hud-header">
+      <div class="hud-header-inner">
+        <a href="#" class="hud-brand">
+          <span class="hud-brand-dot"></span>
+          <span class="hud-brand-text">CORE_CONSOLE_v3.6</span>
+        </a>
+        <div class="hud-system-status">
+          <span class="status-indicator"></span>
+          <span class="status-text font-mono">STATUS: ACTIVE // CALIBRATED</span>
+        </div>
+        <div class="hud-clock font-mono" id="hud-clock">00:00:00 UTC</div>
+        <button type="button" id="hud-menu-btn" class="hud-menu-btn" aria-expanded="false" aria-controls="hud-nav" aria-label="Toggle Deck Navigation">
+          <span class="hud-menu-btn-line"></span>
+          <span class="hud-menu-btn-line"></span>
+        </button>
+      </div>
+      
+      <!-- HUD Nav Drawer -->
+      <nav id="hud-nav" class="hud-nav">
+        <div class="hud-nav-inner font-mono">
+          <a href="#about" class="hud-nav-link">01 // ABOUT</a>
+          <a href="#playground" class="hud-nav-link">02 // PLAYGROUND</a>
+          <a href="#experience" class="hud-nav-link">03 // TIMELINE</a>
+          <a href="#work" class="hud-nav-link">04 // SELECTED_WORKS</a>
+          <a href="#roi" class="hud-nav-link">05 // ROI_PREDICTOR</a>
+          <a href="#stack" class="hud-nav-link">06 // SYSTEMS_MATRIX</a>
+          <a href="#contact" class="hud-nav-link hud-nav-cta">07 // INITIALIZE_PROJECT</a>
+        </div>
+      </nav>
+    </header>
+
+    <main class="hud-main">
+      
+      <!-- LEFT HUD SIDE PANEL: System Monitoring HUD -->
+      <aside class="hud-left-panel font-mono">
+        <div class="hud-avatar-box corner-brackets">
+          <div class="avatar-frame">
+            <img src="assets/noor_wattoo_portrait.png" alt="M. Noor Ul Amin">
+            <div class="avatar-scan-line"></div>
+          </div>
+          <div class="avatar-details">
+            <span class="font-heading avatar-name">M. NOOR UL AMIN</span>
+            <span class="avatar-title text-cyan">AUTOMATION ARCHITECT</span>
+            <span class="avatar-location">LOC: PK_LH_STATION</span>
+          </div>
+        </div>
+        
+        <div class="hud-telemetry corner-brackets mt-4">
+          <div class="telemetry-header">SYSTEM_TELEMETRY</div>
+          <div class="telemetry-grid">
+            <div class="telemetry-item">
+              <span class="telemetry-label">TRACKED REVENUE</span>
+              <span class="telemetry-value text-amber">$7M+</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-label">PEAK CAMPAIGN ROI</span>
+              <span class="telemetry-value text-green">1446%</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-label">GHL PIPELINES</span>
+              <span class="telemetry-value text-cyan">100+</span>
+            </div>
+            <div class="telemetry-item">
+              <span class="telemetry-label">EXPERIENCE LOG</span>
+              <span class="telemetry-value">13 YRS</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hud-compliance corner-brackets mt-4">
+          <div class="compliance-row">
+            <span class="compliance-badge text-green">HIPAA_VERIFIED</span>
+            <span class="compliance-badge text-cyan">META_CERTIFIED</span>
+          </div>
+        </div>
+      </aside>
+
+      <!-- CENTRAL WORKSPACE PANELS -->
+      <div class="hud-workspace">
+        
+        <!-- SECTION 1: HERO OVERVIEW -->
+        <section id="about" class="hud-section active-section">
+          <div class="panel-card corner-brackets">
+            <span class="panel-section-tag font-mono">CMD_MODULE // 01</span>
+            <h1 class="font-heading text-left text-clamp-title font-bold mt-2">
+              Architecting marketing <span class="gradient-text font-serif italic font-normal">pipelines</span> that self-optimize.
+            </h1>
+            <p class="panel-desc text-muted mt-4 font-serif text-lg leading-relaxed max-w-2xl">
+              I link traffic sources (Meta Ads, Google PPC) with backend database systems (GoHighLevel, custom APIs). The result is a unified conversion loop that tracks, qualifies, and automates CRM operations on autopilot.
+            </p>
+            <div class="panel-actions mt-6">
+              <a href="#playground" class="hud-btn hud-btn-primary font-mono">Run Automation Sandbox →</a>
+              <a href="#contact" class="hud-btn hud-btn-secondary font-mono">Initialize Connection</a>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 2: INTERACTIVE AUTOMATION SANDBOX -->
+        <section id="playground" class="hud-section">
+          <div class="panel-card corner-brackets">
+            <span class="panel-section-tag font-mono">CMD_MODULE // 02</span>
+            <h2 class="font-heading text-2xl font-bold tracking-tight">Automation Trigger Sandbox</h2>
+            <p class="panel-desc text-muted mt-1 text-sm">Select a user trigger to simulate the live routing pathway and view terminal logs.</p>
+            
+            <div class="playground-grid mt-6">
+              
+              <!-- Trigger buttons -->
+              <div class="playground-triggers font-mono">
+                <button type="button" class="trigger-btn active-trigger" data-trigger="meta-click">
+                  <span class="trigger-indicator"></span>
+                  <span>01 // META_AD_CLICK</span>
+                </button>
+                <button type="button" class="trigger-btn" data-trigger="form-submit">
+                  <span class="trigger-indicator"></span>
+                  <span>02 // FORM_SUBMIT</span>
+                </button>
+                <button type="button" class="trigger-btn" data-trigger="incoming-call">
+                  <span class="trigger-indicator"></span>
+                  <span>03 // INBOUND_CALL</span>
+                </button>
+                <button type="button" class="trigger-btn" data-trigger="cart-abandon">
+                  <span class="trigger-indicator"></span>
+                  <span>04 // CART_ABANDON</span>
+                </button>
+              </div>
+              
+              <!-- Routing path SVG -->
+              <div class="playground-path relative" aria-hidden="true">
+                <svg class="playground-svg" viewBox="0 0 200 120" preserveAspectRatio="none">
+                  <!-- Base rail lines -->
+                  <path class="svg-rail" d="M10 60 C 50 60, 50 15, 100 15" />
+                  <path class="svg-rail" d="M10 60 C 50 60, 50 60, 100 60" />
+                  <path class="svg-rail" d="M10 60 C 50 60, 50 105, 100 105" />
+                  
+                  <path class="svg-rail" d="M100 15 C 150 15, 150 60, 190 60" />
+                  <path class="svg-rail" d="M100 60 C 150 60, 150 60, 190 60" />
+                  <path class="svg-rail" d="M100 105 C 150 105, 150 60, 190 60" />
+
+                  <!-- Active pulse paths -->
+                  <path id="pulse-path-1" class="svg-pulse" d="M10 60 C 50 60, 50 15, 100 15" />
+                  <path id="pulse-path-2" class="svg-pulse" d="M10 60 C 50 60, 50 60, 100 60" />
+                  <path id="pulse-path-3" class="svg-pulse" d="M10 60 C 50 60, 50 105, 100 105" />
+                  
+                  <path id="pulse-path-4" class="svg-pulse" d="M100 15 C 150 15, 150 60, 190 60" />
+                  <path id="pulse-path-5" class="svg-pulse" d="M100 60 C 150 60, 150 60, 190 60" />
+                  <path id="pulse-path-6" class="svg-pulse" d="M100 105 C 150 105, 150 60, 190 60" />
+                </svg>
+                
+                <!-- Flow node indicators -->
+                <div class="flow-node node-left font-mono" style="top:50%; left:5%;">IN</div>
+                <div class="flow-node node-center font-mono" id="node-mid-1" style="top:12.5%; left:50%;">API</div>
+                <div class="flow-node node-center font-mono" id="node-mid-2" style="top:50%; left:50%;">CRM</div>
+                <div class="flow-node node-center font-mono" id="node-mid-3" style="top:87.5%; left:50%;">BOT</div>
+                <div class="flow-node node-right font-mono" style="top:50%; left:95%;">OUT</div>
+              </div>
+              
+              <!-- Console Logs Terminal -->
+              <div class="playground-terminal font-mono">
+                <div class="terminal-log-header">EXECUTION_LOG</div>
+                <div id="terminal-screen" class="terminal-screen">
+                  <p class="text-cyan">[17:09:01] CONSOLE INIT SUCCESSFUL.</p>
+                  <p class="text-cyan">[17:09:02] WAITING FOR INPUT...</p>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 3: MILITARY SYSTEM DECISION-TREE TIMELINE (Experience) -->
+        <section id="experience" class="hud-section">
+          <div class="panel-card corner-brackets">
+            <span class="panel-section-tag font-mono">CMD_MODULE // 03</span>
+            <div class="flex-title-block">
+              <h2 class="font-heading text-2xl font-bold tracking-tight">Milestones Flow-Chart</h2>
+              <div class="watermark-year font-mono" id="timeline-aside-year">2023</div>
+            </div>
+            
+            <div class="timeline-hud-layout mt-6">
+              
+              <!-- Left: Milestones selector flow -->
+              <div class="timeline-hud-flow font-mono">
+                <div class="timeline-flow-connector" aria-hidden="true">
+                  <div id="timeline-flow-progress" class="timeline-flow-progress"></div>
+                </div>
+                
+                <button type="button" class="flow-milestone-node active-milestone" data-index="0" data-year="2023">
+                  <span class="milestone-dot"></span>
+                  <span class="milestone-title">01 // DIGITAL SOURCERS</span>
+                </button>
+                <button type="button" class="flow-milestone-node" data-index="1" data-year="2022">
+                  <span class="milestone-dot"></span>
+                  <span class="milestone-title">02 // CARBONIC IT SOLUTIONS</span>
+                </button>
+                <button type="button" class="flow-milestone-node" data-index="2" data-year="2021">
+                  <span class="milestone-dot"></span>
+                  <span class="milestone-title">03 // AXIS SOLICITORS LTD</span>
+                </button>
+                <button type="button" class="flow-milestone-node" data-index="3" data-year="2021">
+                  <span class="milestone-dot"></span>
+                  <span class="milestone-title">04 // CARBONIC IT DIVISION</span>
+                </button>
+                <button type="button" class="flow-milestone-node" data-index="4" data-year="2018">
+                  <span class="milestone-dot"></span>
+                  <span class="milestone-title">05 // GLOBAL SHOPAHOLICS LLC</span>
+                </button>
+                <button type="button" class="flow-milestone-node" data-index="5" data-year="2020">
+                  <span class="milestone-dot"></span>
+                  <span class="milestone-title">06 // CHAL FOUNDATION &amp; CONSULTING</span>
+                </button>
+              </div>
+              
+              <!-- Right: Dedicated monitor card -->
+              <div class="timeline-hud-monitor" id="timeline-hud-monitor">
+                <div class="monitor-header font-mono">MONITOR_INDEX_01 // ACTIVE</div>
+                <div class="monitor-body">
+                  <span class="monitor-badge font-mono text-cyan" id="monitor-role-badge">Digital Marketing &amp; Sales Head</span>
+                  <h3 class="font-heading text-xl font-bold mt-2" id="monitor-co-title">Digital Sourcers</h3>
+                  <div class="monitor-meta font-mono text-xs text-muted mt-1" id="monitor-meta-text">2022 — 2023 // Lahore, PK</div>
+                  
+                  <ul class="monitor-bullets mt-4" id="monitor-bullets-list">
+                    <li>Ran Facebook + Google Ads end-to-end, optimizing average CPCs.</li>
+                    <li>Owned organic search keyword strategy, indexing, and link acquisitions.</li>
+                    <li>Generated <strong>$2M+ in tracked revenue within 10 months</strong>.</li>
+                  </ul>
+                  
+                  <div class="monitor-tools mt-4" id="monitor-tools-row">
+                    <span class="tech-pill font-mono">Meta Ads</span>
+                    <span class="tech-pill font-mono">Google Ads</span>
+                    <span class="tech-pill font-mono">SEO</span>
+                    <span class="tech-pill font-mono">Funnels</span>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 4: DECK SELECTOR (Selected Works) -->
+        <section id="work" class="hud-section">
+          <div class="panel-card corner-brackets">
+            <span class="panel-section-tag font-mono">CMD_MODULE // 04</span>
+            <h2 class="font-heading text-2xl font-bold tracking-tight">System Proof Logs</h2>
+            <p class="panel-desc text-muted mt-1 text-sm">Select a diagnostic file to load dashboard screenshots, qualifying parameters, and ad spend statistics.</p>
+            
+            <div class="work-hud-layout mt-6">
+              <!-- Left selectors -->
+              <div class="work-hud-selectors font-mono">
+                <button type="button" class="work-select-btn active-work-btn" data-project="0">
+                  <span class="select-indicator"></span>
+                  <span>FILE_01 // REI_COACHES_GHL</span>
+                </button>
+                <button type="button" class="work-select-btn" data-project="1">
+                  <span class="select-indicator"></span>
+                  <span>FILE_02 // SIX_PRIORITY_BOT</span>
+                </button>
+                <button type="button" class="work-select-btn" data-project="2">
+                  <span class="select-indicator"></span>
+                  <span>FILE_03 // MESSAGE_ROUTER</span>
+                </button>
+                <button type="button" class="work-select-btn" data-project="3">
+                  <span class="select-indicator"></span>
+                  <span>FILE_04 // PAID_MEDIA_PPC</span>
+                </button>
+                <button type="button" class="work-select-btn" data-project="4">
+                  <span class="select-indicator"></span>
+                  <span>FILE_05 // HIGH_CONVERTING_FUNNELS</span>
+                </button>
+              </div>
+              
+              <!-- Right display board -->
+              <div class="work-hud-board corner-brackets" id="work-hud-board">
+                <div class="board-visual">
+                  <img src="assets/ghl-dashboard.png" alt="GoHighLevel REI Coaches CRM Dashboard" id="board-image">
+                  <div class="board-grid-glow"></div>
+                </div>
+                <div class="board-details">
+                  <div class="flex-badge-block">
+                    <span class="board-badge font-mono text-cyan" id="board-category">GHL CRM BUILD</span>
+                    <span class="board-highlight font-mono text-amber" id="board-highlight">$739K Opportunity Value</span>
+                  </div>
+                  <h3 class="font-heading text-2xl font-bold mt-2" id="board-title">Full Pipeline Command Center</h3>
+                  <p class="board-desc text-muted mt-3 text-sm leading-relaxed" id="board-desc">
+                    Comprehensive GoHighLevel CRM setup showcasing 2,628 active pipeline leads and a total opportunity value of $739.24K. Wired all form submissions, trigger nodes, and notifications.
+                  </p>
+                </div>
+              </div>
+            </div>
+            
+          </div>
+        </section>
+
+        <!-- SECTION 5: INTERACTIVE PPC ROI CALCULATOR -->
+        <section id="roi" class="hud-section">
+          <div class="panel-card corner-brackets">
+            <span class="panel-section-tag font-mono">CMD_MODULE // 05</span>
+            <h2 class="font-heading text-2xl font-bold tracking-tight">Campaign ROI Modulator</h2>
+            <p class="panel-desc text-muted mt-1 text-sm">Drag values to simulate Google PPC or Meta funnel spend, CPL, and revenue outputs.</p>
+            
+            <div class="roi-hud-grid mt-6">
+              
+              <!-- Sliders Panel -->
+              <div class="roi-sliders font-mono">
+                <!-- Slider 1 -->
+                <div class="slider-group">
+                  <div class="slider-label-row">
+                    <span>A // MONTHLY_AD_SPEND</span>
+                    <span class="text-amber" id="spend-val">$2,500</span>
+                  </div>
+                  <input type="range" id="spend-slider" class="roi-range" min="500" max="25000" step="500" value="2500">
+                </div>
+                
+                <!-- Slider 2 -->
+                <div class="slider-group mt-4">
+                  <div class="slider-label-row">
+                    <span>B // AVERAGE_CPC</span>
+                    <span class="text-cyan" id="cpc-val">$0.88</span>
+                  </div>
+                  <input type="range" id="cpc-slider" class="roi-range" min="0.20" max="5.00" step="0.04" value="0.88">
+                </div>
+                
+                <!-- Slider 3 -->
+                <div class="slider-group mt-4">
+                  <div class="slider-label-row">
+                    <span>C // CONVERSION_RATE</span>
+                    <span class="text-green" id="conv-val">5.0%</span>
+                  </div>
+                  <input type="range" id="conv-slider" class="roi-range" min="1.0" max="15.0" step="0.5" value="5.0">
+                </div>
+              </div>
+              
+              <!-- SVG Gauge Funnel & Outputs -->
+              <div class="roi-outputs corner-brackets font-mono">
+                <div class="roi-output-header">SIMULATED_FUNNEL_METRICS</div>
+                <div class="roi-funnel-graphic" aria-hidden="true">
+                  <!-- SVG representation of Funnel tiers -->
+                  <svg viewBox="0 0 160 100" class="roi-svg-funnel">
+                    <!-- Impressions tier -->
+                    <polygon points="10 5, 150 5, 130 30, 30 30" fill="rgba(255, 255, 255, 0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+                    <!-- Clicks tier -->
+                    <polygon points="32 33, 128 33, 110 58, 50 58" fill="rgba(0, 240, 255, 0.05)" stroke="rgba(0, 240, 255, 0.2)" stroke-width="1"/>
+                    <!-- Conversions tier -->
+                    <polygon points="52 61, 108 61, 90 86, 70 86" fill="rgba(0, 255, 102, 0.08)" stroke="rgba(0, 255, 102, 0.25)" stroke-width="1"/>
+                    
+                    <text x="80" y="20" fill="var(--color-muted)" font-size="5" text-anchor="middle">IMPRESSIONS: <tspan id="impressions-text">284K</tspan></text>
+                    <text x="80" y="48" fill="#00f0ff" font-size="5" text-anchor="middle">CLICKS: <tspan id="clicks-text">2,840</tspan></text>
+                    <text x="80" y="76" fill="#00ff66" font-size="5" text-anchor="middle">LEADS: <tspan id="leads-text">142</tspan></text>
+                  </svg>
+                </div>
+                
+                <div class="roi-stats-row mt-4">
+                  <div class="roi-stat-box">
+                    <span class="roi-stat-lbl">COST PER LEAD</span>
+                    <span class="roi-stat-val text-cyan" id="roi-cpl">$17.60</span>
+                  </div>
+                  <div class="roi-stat-box">
+                    <span class="roi-stat-lbl">CONVERSIONS</span>
+                    <span class="roi-stat-val text-green" id="roi-leads">142</span>
+                  </div>
+                </div>
+              </div>
+              
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 6: THE SYSTEMS MATRIX (Toolkit & Certifications) -->
+        <section id="stack" class="hud-section">
+          <div class="panel-card corner-brackets">
+            <span class="panel-section-tag font-mono">CMD_MODULE // 06</span>
+            <h2 class="font-heading text-2xl font-bold tracking-tight">Systems Matrix</h2>
+            <p class="panel-desc text-muted mt-1 text-sm">Interactive toolkit showing tools I configure and run on autopilot.</p>
+            
+            <div class="stack-grid mt-6">
+              
+              <div class="matrix-card" data-slug="gohighlevel">
+                <div class="matrix-glow"></div>
+                <div class="matrix-card-inner">
+                  <div class="matrix-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
+                  </div>
+                  <h3 class="font-heading text-lg font-bold mt-3">GoHighLevel</h3>
+                  <p class="text-sm text-muted mt-1">Deep CRM architecture, opportunity custom tags, workflow logs, and calendar webhooks.</p>
+                </div>
+              </div>
+              
+              <div class="matrix-card" data-slug="workflow">
+                <div class="matrix-glow"></div>
+                <div class="matrix-card-inner">
+                  <div class="matrix-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="23 4 23 10 17 10"></polyline><polyline points="1 20 1 14 7 14"></polyline><path d="M3.51 9a9 9 0 0 1 14.85-3.36L23 10M1 14l4.64 4.36A9 9 0 0 0 20.49 15"/></svg>
+                  </div>
+                  <h3 class="font-heading text-lg font-bold mt-3">Pipeline Workflows</h3>
+                  <p class="text-sm text-muted mt-1">Simultaneous omnichannel message routers, qualification parameters, and follow-ups.</p>
+                </div>
+              </div>
+              
+              <div class="matrix-card" data-slug="apis">
+                <div class="matrix-glow"></div>
+                <div class="matrix-card-inner">
+                  <div class="matrix-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect><line x1="9" y1="3" x2="9" y2="21"></line><line x1="15" y1="3" x2="15" y2="21"></line><line x1="3" y1="9" x2="21" y2="9"></line><line x1="3" y1="15" x2="21" y2="15"/></svg>
+                  </div>
+                  <h3 class="font-heading text-lg font-bold mt-3">Zapier &amp; Custom APIs</h3>
+                  <p class="text-sm text-muted mt-1">Database synchronization, custom webhook posts, and serverless endpoint listeners.</p>
+                </div>
+              </div>
+              
+              <div class="matrix-card" data-slug="meta">
+                <div class="matrix-glow"></div>
+                <div class="matrix-card-inner">
+                  <div class="matrix-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+                  </div>
+                  <h3 class="font-heading text-lg font-bold mt-3">Meta Ad Scaling</h3>
+                  <p class="text-sm text-muted mt-1">High-budget acquisition funnels, pixels, Conversions API, and CBO algorithms.</p>
+                </div>
+              </div>
+              
+              <div class="matrix-card" data-slug="google">
+                <div class="matrix-glow"></div>
+                <div class="matrix-card-inner">
+                  <div class="matrix-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/></svg>
+                  </div>
+                  <h3 class="font-heading text-lg font-bold mt-3">Google PPC Search</h3>
+                  <p class="text-sm text-muted mt-1">Bidding optimizations, Shopping ad networks, bid caps, and search intent keyword clusters.</p>
+                </div>
+              </div>
+              
+              <div class="matrix-card" data-slug="seo">
+                <div class="matrix-glow"></div>
+                <div class="matrix-card-inner">
+                  <div class="matrix-icon">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/></svg>
+                  </div>
+                  <h3 class="font-heading text-lg font-bold mt-3">SEO Analytics</h3>
+                  <p class="text-sm text-muted mt-1">Competitor research, crawl maps, page speed metrics, and backlink audit logs.</p>
+                </div>
+              </div>
+              
+            </div>
+            
+            <!-- Certifications grid -->
+            <div class="certifications-hud-grid mt-8">
+              <div class="cert-hud-card corner-brackets">
+                <h4 class="font-heading text-base font-bold text-foreground">Meta Certified Marketing Associate</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Certified expertise across Meta business and ads platform operations.</p>
+                <a href="https://www.linkedin.com/in/mnawattoo/" target="_blank" rel="noopener" class="cert-hud-link font-mono text-[10px] text-cyan mt-3 inline-block">VERIFY_ON_LINKEDIN →</a>
+              </div>
+              <div class="cert-hud-card corner-brackets">
+                <h4 class="font-heading text-base font-bold text-foreground">HIPAA Seal of Compliance</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Verified competency in managing healthcare data securely inside workflows.</p>
+                <a href="https://www.linkedin.com/in/mnawattoo/" target="_blank" rel="noopener" class="cert-hud-link font-mono text-[10px] text-cyan mt-3 inline-block">VERIFY_ON_LINKEDIN →</a>
+              </div>
+              <div class="cert-hud-card corner-brackets">
+                <h4 class="font-heading text-base font-bold text-foreground">Google Ads Search Professional</h4>
+                <p class="text-xs text-muted mt-1 leading-relaxed">Certified in search advertising campaign design and Google bidding strategies.</p>
+                <a href="https://www.linkedin.com/in/mnawattoo/" target="_blank" rel="noopener" class="cert-hud-link font-mono text-[10px] text-cyan mt-3 inline-block">VERIFY_ON_LINKEDIN →</a>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- SECTION 7: INITIALIZE CONNECTION (Contact) -->
+        <section id="contact" class="hud-section">
+          <div class="panel-card corner-brackets">
+            <span class="panel-section-tag font-mono">CMD_MODULE // 07</span>
+            
+            <div class="contact-hud-inner">
+              
+              <!-- Form Success Screen -->
+              <div id="contact-success-card" class="success-screen font-mono">
+                <div class="success-icon-badge">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+                </div>
+                <h3 class="font-heading text-xl font-bold mt-4">Connection Initialized</h3>
+                <p class="text-sm text-muted mt-2">Data transmitted. Handshake verified. Noor will review parameters and connect within 24 hours.</p>
+                <button type="button" id="success-reset-btn" class="hud-btn hud-btn-secondary mt-6">Open Connection Terminal</button>
+              </div>
+
+              <!-- Form -->
+              <form id="contact-form" class="contact-hud-form font-mono">
+                <h2 class="font-heading text-2xl font-bold text-foreground mb-4">Initialize Project Parameters</h2>
+                
+                <div class="hud-form-field">
+                  <label for="contact-name" class="hud-form-label">01 // CLIENT_NAME</label>
+                  <input type="text" id="contact-name" name="name" class="hud-form-input" placeholder="Enter name..." required>
+                  <div class="hud-form-line"></div>
+                </div>
+                
+                <div class="hud-form-field mt-4">
+                  <label for="contact-email" class="hud-form-label">02 // CONTACT_EMAIL</label>
+                  <input type="email" id="contact-email" name="email" class="hud-form-input" placeholder="Enter email address..." required>
+                  <div class="hud-form-line"></div>
+                </div>
+                
+                <div class="hud-form-field mt-4">
+                  <label for="contact-message" class="hud-form-label">03 // INSTRUCTIONS</label>
+                  <textarea id="contact-message" name="message" class="hud-form-textarea" placeholder="Enter pipeline specifications or goals..." required></textarea>
+                  <div class="hud-form-line"></div>
+                </div>
+                
+                <div class="flex-submit mt-6">
+                  <button type="submit" class="hud-btn hud-btn-primary">Connect Console</button>
+                  
+                  <div class="contact-details font-mono text-xs text-muted">
+                    <p>✉ mnoorulaminwattoo@gmail.com</p>
+                    <p>✆ +92 308 2331157</p>
+                  </div>
+                </div>
+              </form>
+            </div>
+            
+          </div>
+        </section>
+
+      </div>
+    </main>
+
+    <!-- HUD FOOTER -->
+    <footer class="hud-footer font-mono">
+      <div class="hud-footer-inner">
+        <p class="footer-copy">© 2026 MUHAMMAD NOOR UL AMIN // LAHORE, PK // DECK ARCHITECTED</p>
+        
+        <!-- social Icons (Facebook, LinkedIn, Instagram, Upwork) -->
+        <div class="footer-social-icons">
+          <a href="https://www.facebook.com/nwattoo/" target="_blank" rel="noopener" aria-label="Facebook">
+            <svg viewBox="0 0 24 24"><path d="M22 12.06C22 6.5 17.52 2 12 2S2 6.5 2 12.06c0 5.02 3.66 9.18 8.44 9.94v-7.03H7.9v-2.91h2.54V9.85c0-2.52 1.5-3.91 3.78-3.91 1.09 0 2.24.2 2.24.2v2.47h-1.26c-1.24 0-1.63.78-1.63 1.57v1.88h2.78l-.45 2.91h-2.33V22c4.78-.76 8.44-4.92 8.44-9.94Z"/></svg>
+          </a>
+          <a href="https://www.linkedin.com/in/mnawattoo/" target="_blank" rel="noopener" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29ZM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12ZM7.12 20.45H3.55V9h3.57v11.45Z"/></svg>
+          </a>
+          <a href="https://www.instagram.com/m.nur_ul_amin/" target="_blank" rel="noopener" aria-label="Instagram">
+            <svg viewBox="0 0 24 24"><path d="M12 2.16c3.2 0 3.58.01 4.85.07 1.17.05 1.8.25 2.23.41.56.22.96.48 1.38.9.42.42.68.82.9 1.38.16.42.36 1.06.41 2.23.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.05 1.17-.25 1.8-.41 2.23-.22.56-.48.96-.9 1.38-.42.42-.82.68-1.38.9-.42.16-1.06.36-2.23.41-1.27.06-1.65.07-4.85.07s-3.58-.01-4.85-.07c-1.17-.05-1.8-.25-2.23-.41a3.72 3.72 0 0 1-1.38-.9 3.72 3.72 0 0 1-.9-1.38c-.16-.42-.36-1.06-.41-2.23C2.17 15.58 2.16 15.2 2.16 12s.01-3.58.07-4.85c.05-1.17.25-1.8.41-2.23.22-.56.48-.96.9-1.38.42-.42.82-.68 1.38-.9.42-.16 1.06-.36 2.23-.41C8.42 2.17 8.8 2.16 12 2.16Zm0 1.8c-3.15 0-3.52.01-4.77.07-1.08.05-1.67.23-2.06.38-.52.2-.89.44-1.28.83-.39.39-.63.76-.83 1.28-.15.39-.33.98-.38 2.06-.06 1.25-.07 1.62-.07 4.77s.01 3.52.07 4.77c.05 1.08.23 1.67.38 2.06.2.52.44.89.83 1.28.39.39.76.63 1.28.83.39.15.98.33 2.06.38 1.25.06 1.62.07 4.77.07s3.52-.01 4.77-.07c1.08-.05 1.67-.23 2.06-.38.52-.2.89-.44 1.28-.83.39-.39.63-.76.83-1.28.15-.39.33-.98.38-2.06.06-1.25.07-1.62.07-4.77s-.01-3.52-.07-4.77c-.05-1.08-.23-1.67-.38-2.06-.2-.52-.44-.89-.83-1.28a3.44 3.44 0 0 0-1.28-.83c-.39-.15-.98-.33-2.06-.38-1.25-.06-1.62-.07-4.77-.07Zm0 3.06a5.13 5.13 0 1 1 0 10.26 5.13 5.13 0 0 1 0-10.26Zm0 8.46a3.33 3.33 0 1 0 0-6.66 3.33 3.33 0 0 0 0 6.66Zm5.33-9.87a1.2 1.2 0 1 1-2.4 0 1.2 1.2 0 0 1 2.4 0Z"/></svg>
+          </a>
+          <a href="https://www.upwork.com/freelancers/~01fee12decff510a3c?mp_source=share" target="_blank" rel="noopener" aria-label="Upwork">
+            <svg viewBox="0 0 24 24"><path d="M18.56 7.06c-2.3 0-3.96 1.5-4.6 3.94-1.04-1.57-1.85-3.36-2.32-4.9H8.7v6.02c0 1.18-.96 2.14-2.14 2.14s-2.14-.96-2.14-2.14V6.1H1.5v6.02a5.07 5.07 0 0 0 5.06 5.08 5.07 5.07 0 0 0 5.06-5.08v-1.01c.47.98 1.05 1.97 1.74 2.85l-1.48 7.04h3l1.07-5.1c.94.6 2.03.98 3.61.98a4.93 4.93 0 0 0 4.94-4.96c0-2.7-2.21-4.86-4.94-4.86Zm0 6.83c-1.15 0-2.23-.49-3.14-1.28l.24-.98v-.04c.21-1.17.86-3.14 2.9-3.14 1.53 0 2.77 1.24 2.77 2.77a2.79 2.79 0 0 1-2.77 2.67Z"/></svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Script links -->
+  <script src="index.js"></script>
+</body>
+</html>
